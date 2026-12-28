@@ -152,5 +152,9 @@ body{
 
 .footer{
     background-color: #1F2937;
+    color: #E5E7EB;
     display: flex;
+    justify-content: center;
+    padding: 25px;
+    font-size: 10px;
 }
