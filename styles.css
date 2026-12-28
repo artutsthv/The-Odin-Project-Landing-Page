@@ -1,5 +1,6 @@
 *{
     margin: 0;
+    font-family: Roboto;
 }
 
 body{
@@ -9,7 +10,7 @@ body{
 }
 
 .header{
-    background-color: darkslategrey;
+    background-color: #1F2937;
     display: flex;
     flex-direction: column;
 }
@@ -18,6 +19,11 @@ body{
 .header-top{
     display: flex;
     justify-content: space-around;
+}
+
+.header-logo{
+    font-size: 24px;
+    color: #F9FAF8;
 }
 
 .header-top-links{
@@ -31,9 +37,30 @@ body{
     flex-direction: row;
 }
 
+.title{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.description{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.button{
+    background-color: #3882F6;
+}
+
 .content-top{
     display: flex;
     flex-direction: column;
+}
+
+.content-title{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
 }
 
 .boxes{
@@ -42,9 +69,13 @@ body{
 }
 
 .content-center{
-    background-color: grey;
     display: flex;
     flex-direction: column;
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
 }
 
 .content-buttom{
@@ -54,9 +85,10 @@ body{
 .buttom-box{
     display: flex;
     flex-direction: row;
+    background-color: #3882F6;
 }
 
 .footer{
-    background-color: darkslategrey;
+    background-color: #1F2937;
     display: flex;
 }
