@@ -3,7 +3,6 @@
     font-family: Roboto;
 }  
 
-
 body{
     display: flex;
     flex-direction: column;
@@ -15,7 +14,6 @@ body{
     display: flex;
     flex-direction: column;
 }
-
 
 .header-top{
     display: flex;
