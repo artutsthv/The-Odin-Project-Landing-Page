@@ -89,11 +89,23 @@ body{
 .boxes{
     display: flex;
     flex-direction: row;
-    gap: 50px;
+    gap: 70px;
 }
 
 .box{
     width: 150px;
+}
+
+.square{
+    width: 150px;
+    height: 150px;
+    border: 5px solid #3882F6;
+    border-radius: 20px;
+}
+
+.square-text{
+    text-align: center;
+    font-size: 14px;
 }
 
 .content-center{
@@ -101,7 +113,7 @@ body{
     flex-direction: column;
     align-items: center;
     background-color: #E5E7EB;
-    padding: 80px;
+    padding: 100px;
 }
 
 .quote{
